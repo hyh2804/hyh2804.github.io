@@ -9,7 +9,8 @@ Multi-page academic website hosted at https://hyh2804.github.io/.
 - Publications: `publications.html`
 - CV: `cv.html`
 - Notes and files: `resources.html`
-- Contact: `contact.html`
+- Talks: `talks.html`
+- Email: `index.html#email` (under Quick links)
 
 ## Add a CV or other PDF
 
